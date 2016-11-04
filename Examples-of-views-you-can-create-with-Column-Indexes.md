@@ -1,9 +1,9 @@
 <table>
   <thead>
     <tr>
-      <td>**To filter by**</td>
-      <td>**Index the**</td>
-      <td>**For example**</td>
+      <td><b>To filter by</b></td>
+      <td><b>Index the</b></td>
+      <td><b>For example</b></td>
     </tr>
   </thead>
   <tbody>
