@@ -1,3 +1,4 @@
+## Background ##
 SharePoint places restrictions on the use of lists and libraries containing more than 5,000 items or documents. This is called the List View Threshold (LVT). It does this to protect the overall service, preventing the execution of expensive operations that could adversely affect performance.
 
 ## Why is 5,000 such a magic number?
